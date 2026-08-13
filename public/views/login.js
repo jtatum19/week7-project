@@ -50,7 +50,7 @@ export function renderLogin(root, onSuccess) {
             'div',
             { class: 'brand', style: { padding: '0 0 18px' } },
             h('div', { class: 'mark' }, '⚡'),
-            h('div', {}, 'FieldPulse', h('small', {}, 'Field service management')),
+            h('div', {}, 'Truckroll', h('small', {}, 'Field service management')),
           ),
           form,
           h(

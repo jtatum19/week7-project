@@ -46,9 +46,9 @@ const patch = (path, body) => call('PATCH', path, body);
 const del = (path) => call('DELETE', path, null);
 
 before(async () => {
-  dataDir = mkdtempSync(join(tmpdir(), 'fieldpulse-test-'));
+  dataDir = mkdtempSync(join(tmpdir(), 'truckroll-test-'));
   server = spawn(process.execPath, [join(root, 'server', 'index.js')], {
-    env: { ...process.env, PORT: String(PORT), FIELDPULSE_DATA_DIR: dataDir, HOST: '127.0.0.1' },
+    env: { ...process.env, PORT: String(PORT), TRUCKROLL_DATA_DIR: dataDir, HOST: '127.0.0.1' },
     stdio: ['ignore', 'pipe', 'pipe'],
   });
 

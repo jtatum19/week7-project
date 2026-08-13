@@ -139,7 +139,7 @@ startAutomationTimer(30);
 server.listen(PORT, HOST, () => {
   const config = settings();
   console.log('');
-  console.log(`  FieldPulse — ${config.company.name}`);
+  console.log(`  Truckroll — ${config.company.name}`);
   console.log(`  ▸ http://localhost:${PORT}`);
   console.log(`  ▸ data: ${DATA_DIR}`);
   console.log(`  ▸ sign in: ${db().users.find((user) => user.role === 'admin')?.email} / demo1234`);

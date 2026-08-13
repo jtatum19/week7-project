@@ -214,13 +214,13 @@ export async function renderSettings(root) {
         h('div', { class: 'row' },
           ...[['', 'Match system'], ['light', 'Light'], ['dark', 'Dark']].map(([value, label]) =>
             h('button', {
-              class: (localStorage.getItem('fieldpulse.theme') || '') === value ? 'primary' : '',
+              class: (localStorage.getItem('truckroll.theme') || '') === value ? 'primary' : '',
               onclick: () => {
                 if (value) {
-                  localStorage.setItem('fieldpulse.theme', value);
+                  localStorage.setItem('truckroll.theme', value);
                   document.documentElement.dataset.theme = value;
                 } else {
-                  localStorage.removeItem('fieldpulse.theme');
+                  localStorage.removeItem('truckroll.theme');
                   delete document.documentElement.dataset.theme;
                 }
                 draw();
@@ -257,5 +257,5 @@ export async function renderSettings(root) {
 }
 
 // Apply the saved theme as early as possible so there's no flash of the wrong one.
-const savedTheme = localStorage.getItem('fieldpulse.theme');
+const savedTheme = localStorage.getItem('truckroll.theme');
 if (savedTheme) document.documentElement.dataset.theme = savedTheme;

@@ -1,8 +1,8 @@
 {
-  "name": "fieldpulse",
+  "name": "truckroll",
   "version": "1.0.0",
   "private": true,
-  "description": "FieldPulse — field service management: CRM, estimating, work orders, invoicing, dispatch, route optimization, and email marketing.",
+  "description": "Truckroll — field service management: CRM, estimating, work orders, invoicing, dispatch, route optimization, and email marketing.",
   "type": "module",
   "engines": {
     "node": ">=20"

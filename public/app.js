@@ -16,7 +16,7 @@ import { renderReports } from './views/reports.js';
 import { renderSettings } from './views/settings.js';
 
 // Apply the saved theme before first paint so there's no flash of the wrong one.
-const savedTheme = localStorage.getItem('fieldpulse.theme');
+const savedTheme = localStorage.getItem('truckroll.theme');
 if (savedTheme) document.documentElement.dataset.theme = savedTheme;
 
 /** Shared app state — the signed-in user, company settings, and nav counters. */
@@ -93,7 +93,7 @@ function sidebar() {
       'div',
       { class: 'brand' },
       h('div', { class: 'mark' }, '⚡'),
-      h('div', {}, 'FieldPulse', h('small', {}, store.settings?.company?.name || '')),
+      h('div', {}, 'Truckroll', h('small', {}, store.settings?.company?.name || '')),
     ),
     h('nav', { class: 'nav' }, ...items),
     h(

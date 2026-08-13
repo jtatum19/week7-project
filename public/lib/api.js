@@ -3,7 +3,7 @@
  * every caller can just try/catch, and bounces to the login screen on a 401.
  */
 
-const TOKEN_KEY = 'fieldpulse.token';
+const TOKEN_KEY = 'truckroll.token';
 
 export const auth = {
   get token() {

@@ -56,7 +56,7 @@ export function bearerToken(req) {
   const header = req.headers.authorization || '';
   if (header.startsWith('Bearer ')) return header.slice(7).trim();
   const cookie = req.headers.cookie || '';
-  const match = cookie.match(/(?:^|;\s*)fp_session=([^;]+)/);
+  const match = cookie.match(/(?:^|;\s*)tr_session=([^;]+)/);
   return match ? decodeURIComponent(match[1]) : null;
 }
 

@@ -1,4 +1,4 @@
-# FieldPulse
+# Truckroll
 
 Field service management for trade contractors — HVAC, plumbing, electrical, refrigeration.
 Customer database, estimating, work orders, invoicing, dispatch with route optimization, and
@@ -201,7 +201,7 @@ State lives in `data/db.json`, created on first run. Delete it (or `npm run seed
 | --- | --- | --- |
 | `PORT` | `3000` | HTTP port |
 | `HOST` | `0.0.0.0` | Bind address |
-| `FIELDPULSE_DATA_DIR` | `server/../data` | Where `db.json` lives |
+| `TRUCKROLL_DATA_DIR` | `server/../data` | Where `db.json` lives |
 
 ### Sending real email
 

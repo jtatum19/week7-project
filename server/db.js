@@ -3,7 +3,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
-export const DATA_DIR = process.env.FIELDPULSE_DATA_DIR || join(here, '..', 'data');
+export const DATA_DIR = process.env.TRUCKROLL_DATA_DIR || join(here, '..', 'data');
 const DB_FILE = join(DATA_DIR, 'db.json');
 
 export const COLLECTIONS = [
